@@ -1,0 +1,6 @@
+interface:
+  display_name: "混知漫画配图"
+  short_description: "原创知识漫画长图、正文配图与短视频分镜提示词生成工具"
+  brand_color: "#F39B21"
+  default_prompt: "Use $hunzhi-comic-skill to create original humorous knowledge-comic illustrations."
+
